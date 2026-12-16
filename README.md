@@ -92,6 +92,19 @@
 
 ---
 
+## Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+| --- | --- | --- |
+| [GAAPI-Control-Asistencia](https://github.com/FranDev24/GAAPI-Control-Asistencia) | Sistema de control de asistencia para prácticas clínicas con roles, reglas de calificación y modo offline. | HTML · CSS · JavaScript |
+| [ConsensoIA](https://github.com/FranDev24/ConsensoIA) | Motor de consenso entre modelos de IA con votación ponderada, arbitraje y aprendizaje por retroalimentación. | PowerShell · APIs de IA |
+| [HEW_ECOWHEEL](https://github.com/FranDev24/HEW_ECOWHEEL) | Aplicación web con panel de administración, reproductor multimedia y encuesta de retroalimentación. | HTML · CSS · JavaScript |
+| [AICascadeWidget](https://github.com/FranDev24/AICascadeWidget) | HUD estilo Liquid Glass con cascada de IA, failover y bóveda local de claves. | Python · JavaScript · CSS |
+| [MWB-Bubble](https://github.com/FranDev24/MWB-Bubble) | Burbuja flotante de búsqueda y productividad para Windows con instalador propio. | PowerShell · WPF |
+| [Sistema-ERP-TallerCafe](https://github.com/FranDev24/Sistema-ERP-TallerCafe) | Sistema ERP de taller mecánico y cafetería orientado a objetos. | Java |
+
+---
+
 <details>
 <summary><strong>🛠 Checklist manual (haz esto una vez)</strong></summary>
 
